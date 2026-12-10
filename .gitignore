@@ -178,7 +178,7 @@ cython_debug/
 *.bbl
 *.blg
 *.fdb_latexmk
-*.ffs
+*.fls
 *.log
 *.out 
-*.syntex.gz
+*.synctex.gz
