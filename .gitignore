@@ -172,3 +172,13 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Latex files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.ffs
+*.log
+*.out 
+*.syntex.gz
