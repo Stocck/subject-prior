@@ -182,3 +182,11 @@ cython_debug/
 *.log
 *.out 
 *.synctex.gz
+
+# Data
+code/data.nemar.org/
+code/data/
+
+# Runs
+code/scratch/checkpoints/
+code/checkpoints/
