@@ -1,0 +1,18 @@
+{
+  "experiment_name": "seeg_speech_decoding_sub01",
+  "data_path": "./data.nemar.org/nm000371/v1.0.2",
+  "subject_id": "sub-01",
+  "epochs": 20,
+  "batch_size": 16,
+  "lr": 0.001,
+  "n_branches": 16,
+  "seed": 42,
+  "warmup_ratio": 0.1,
+  "stable_ratio": 0.5,
+  "decay_ratio": 0.4,
+  "gamma": 0.5,
+  "ae_checkpoint": "checkpoints/audio_ae_checkpoint.pt",
+  "comet_key": none,
+  "comet_project": "seeg-speech-decoding",
+  "output_dir": "./scratch/checkpoints"
+}

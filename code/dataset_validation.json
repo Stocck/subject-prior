@@ -1,0 +1,415 @@
+{
+  "dataset": "NEMAR nm000371 v1.0.2",
+  "split_intervals": {
+    "sub-01_task-wordProduction": {
+      "train": [
+        [
+          0.0,
+          180.17264510840178
+        ]
+      ],
+      "validation": [
+        [
+          180.17264510840178,
+          240.23019347786905
+        ]
+      ],
+      "test": [
+        [
+          240.23019347786905,
+          300.2877418473363
+        ]
+      ]
+    },
+    "sub-06_task-wordProduction": {
+      "train": [
+        [
+          0.0,
+          180.22535247802733
+        ]
+      ],
+      "validation": [
+        [
+          180.22535247802733,
+          240.30046997070315
+        ]
+      ],
+      "test": [
+        [
+          240.30046997070315,
+          300.3755874633789
+        ]
+      ]
+    }
+  },
+  "num_workers": 2,
+  "modes": {
+    "supervised": {
+      "dataset_length": 118,
+      "labeled_train_trials": 118,
+      "excluded_trials": 82,
+      "empirical_duration_range_s": [
+        1.990234375,
+        2.01171875
+      ],
+      "subject_id": [
+        "sub-06",
+        "sub-01",
+        "sub-01",
+        "sub-06"
+      ],
+      "recording_id": [
+        "sub-06_task-wordProduction",
+        "sub-01_task-wordProduction",
+        "sub-01_task-wordProduction",
+        "sub-06_task-wordProduction"
+      ],
+      "event_id": [
+        "sub-06_task-wordProduction:row-48",
+        "sub-01_task-wordProduction:row-28",
+        "sub-01_task-wordProduction:row-54",
+        "sub-06_task-wordProduction:row-74"
+      ],
+      "label": [
+        "door",
+        "bakker",
+        "6",
+        "nu"
+      ],
+      "eeg_shape": [
+        4,
+        127,
+        2054
+      ],
+      "eeg_lengths": [
+        2048,
+        2054,
+        2050,
+        2050
+      ],
+      "eeg_sampling_rate_hz": [
+        1024.0,
+        1024.0,
+        1024.0,
+        1024.0
+      ],
+      "windows_s": [
+        [
+          72.0888671875,
+          74.09375
+        ],
+        [
+          42.044921875,
+          44.046875
+        ],
+        [
+          81.0859375,
+          83.0849609375
+        ],
+        [
+          111.14453125,
+          113.1484375
+        ]
+      ],
+      "eeg_windows_s": [
+        [
+          71.9888671875,
+          73.99375
+        ],
+        [
+          41.944921875,
+          43.946875
+        ],
+        [
+          80.9859375,
+          82.9849609375
+        ],
+        [
+          111.04453125,
+          113.0484375
+        ]
+      ],
+      "channel_lengths": [
+        127,
+        127,
+        127,
+        127
+      ],
+      "coordinate_counts": [
+        127,
+        127,
+        127,
+        127
+      ],
+      "has_audio": true,
+      "audio_shape": [
+        4,
+        1,
+        96239
+      ],
+      "audio_lengths": [
+        96239,
+        96098,
+        95958,
+        96192
+      ],
+      "audio_windows_s": [
+        [
+          72.0888671875,
+          74.09375
+        ],
+        [
+          42.044921875,
+          44.046875
+        ],
+        [
+          81.0859375,
+          83.0849609375
+        ],
+        [
+          111.14453125,
+          113.1484375
+        ]
+      ],
+      "audio_sampling_rate_hz": [
+        48000.0,
+        48000.0,
+        48000.0,
+        48000.0
+      ]
+    },
+    "pretrain_labeled": {
+      "dataset_length": 118,
+      "labeled_train_trials": 118,
+      "excluded_trials": 82,
+      "empirical_duration_range_s": [
+        1.990234375,
+        2.01171875
+      ],
+      "subject_id": [
+        "sub-06",
+        "sub-01",
+        "sub-01",
+        "sub-06"
+      ],
+      "recording_id": [
+        "sub-06_task-wordProduction",
+        "sub-01_task-wordProduction",
+        "sub-01_task-wordProduction",
+        "sub-06_task-wordProduction"
+      ],
+      "event_id": [
+        "sub-06_task-wordProduction:row-48",
+        "sub-01_task-wordProduction:row-28",
+        "sub-01_task-wordProduction:row-54",
+        "sub-06_task-wordProduction:row-74"
+      ],
+      "label": [
+        "door",
+        "bakker",
+        "6",
+        "nu"
+      ],
+      "eeg_shape": [
+        4,
+        127,
+        2054
+      ],
+      "eeg_lengths": [
+        2048,
+        2054,
+        2050,
+        2050
+      ],
+      "eeg_sampling_rate_hz": [
+        1024.0,
+        1024.0,
+        1024.0,
+        1024.0
+      ],
+      "windows_s": [
+        [
+          72.0888671875,
+          74.09375
+        ],
+        [
+          42.044921875,
+          44.046875
+        ],
+        [
+          81.0859375,
+          83.0849609375
+        ],
+        [
+          111.14453125,
+          113.1484375
+        ]
+      ],
+      "eeg_windows_s": [
+        [
+          71.9888671875,
+          73.99375
+        ],
+        [
+          41.944921875,
+          43.946875
+        ],
+        [
+          80.9859375,
+          82.9849609375
+        ],
+        [
+          111.04453125,
+          113.0484375
+        ]
+      ],
+      "channel_lengths": [
+        127,
+        127,
+        127,
+        127
+      ],
+      "coordinate_counts": [
+        127,
+        127,
+        127,
+        127
+      ],
+      "has_audio": false
+    },
+    "pretrain_continuous": {
+      "dataset_length": 16,
+      "labeled_train_trials": 118,
+      "excluded_trials": 82,
+      "empirical_duration_range_s": [
+        1.990234375,
+        2.01171875
+      ],
+      "subject_id": [
+        "sub-01",
+        "sub-06",
+        "sub-06",
+        "sub-06"
+      ],
+      "recording_id": [
+        "sub-01_task-wordProduction",
+        "sub-06_task-wordProduction",
+        "sub-06_task-wordProduction",
+        "sub-06_task-wordProduction"
+      ],
+      "event_id": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "label": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "eeg_shape": [
+        4,
+        127,
+        2053
+      ],
+      "eeg_lengths": [
+        2051,
+        2051,
+        2050,
+        2053
+      ],
+      "eeg_sampling_rate_hz": [
+        1024.0,
+        1024.0,
+        1024.0,
+        1024.0
+      ],
+      "windows_s": [
+        [
+          152.9902872595981,
+          154.9932169470981
+        ],
+        [
+          82.02945258083624,
+          84.03140570583624
+        ],
+        [
+          137.19460943448928,
+          139.19656255948928
+        ],
+        [
+          90.25876090880563,
+          92.26071403380563
+        ]
+      ],
+      "eeg_windows_s": [
+        [
+          152.8902872595981,
+          154.8932169470981
+        ],
+        [
+          81.92945258083624,
+          83.93140570583624
+        ],
+        [
+          137.09460943448929,
+          139.09656255948929
+        ],
+        [
+          90.15876090880563,
+          92.16071403380563
+        ]
+      ],
+      "channel_lengths": [
+        127,
+        127,
+        127,
+        127
+      ],
+      "coordinate_counts": [
+        127,
+        127,
+        127,
+        127
+      ],
+      "has_audio": true,
+      "audio_shape": [
+        4,
+        1,
+        96145
+      ],
+      "audio_lengths": [
+        96145,
+        96098,
+        96098,
+        96098
+      ],
+      "audio_windows_s": [
+        [
+          152.9902872595981,
+          154.9932169470981
+        ],
+        [
+          82.02945258083624,
+          84.03140570583624
+        ],
+        [
+          137.19460943448928,
+          139.19656255948928
+        ],
+        [
+          90.25876090880563,
+          92.26071403380563
+        ]
+      ],
+      "audio_sampling_rate_hz": [
+        48000.0,
+        48000.0,
+        48000.0,
+        48000.0
+      ]
+    }
+  }
+}
